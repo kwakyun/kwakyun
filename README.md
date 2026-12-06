@@ -25,5 +25,5 @@
 ## 활동
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=kwakyun&theme=tokyonight&hide_border=true" alt="GitHub 연속 기여 기록" />
+  <img src="https://streak-stats.demolab.com/?user=kwakyun&theme=radical&hide_border=true" alt="GitHub 연속 기여 기록" />
 </div>
