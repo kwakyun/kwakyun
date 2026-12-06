@@ -1,7 +1,5 @@
-<!-- 헤더 배너 -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&amp;color=auto&amp;height=200&amp;section=header&amp;text=Hello%20World&amp;fontSize=70" alt="Hello World" />
-</div>
+<!-- 헤더: 깨지는 외부 배너 대신 텍스트 사용 -->
+<h1 align="center">👋 Hello World</h1>
 
 <!-- 타이핑 효과 자기소개 -->
 <div align="center">
@@ -30,15 +28,13 @@
 
 ### 📊 GitHub 활동
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kwakyun&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" alt="GitHub 활동 통계" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kwakyun&amp;layout=compact&amp;theme=radical&amp;hide_border=true" alt="저장소에서 많이 사용한 언어" />
-</div>
+<!-- 깨지는 통계 카드 2개 대신 GitHub 링크 사용 -->
+| 둘러보기 | 내용 |
+| --- | --- |
+| [GitHub 프로필](https://github.com/kwakyun) | 기여 그래프와 최근 활동 |
+| [공개 저장소](https://github.com/kwakyun?tab=repositories) | 프로젝트와 소스 코드 |
 
+<!-- 연속 기여 카드는 유지 -->
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=kwakyun&amp;theme=radical&amp;hide_border=true" alt="GitHub 연속 기여 기록" />
 </div>
-
-<p align="center">
-  <a href="https://github.com/kwakyun">GitHub 프로필에서 기여 내역 보기</a>
-</p>
